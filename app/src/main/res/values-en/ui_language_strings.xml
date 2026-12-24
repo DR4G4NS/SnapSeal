@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_paste">Paste link</string>
+    <string name="shortcut_search">Search</string>
+    <string name="shortcut_files">My files</string>
+    <string name="shortcut_vault">Vault</string>
+    <string name="save_private">Private download</string>
+    <string name="batch_count">Selected  %1$d/%2$d</string>
+    <string name="cut_warning">Check the start and end of the clip.</string>
+    <string name="converting">Converting to %1$s…</string>
+    <string name="convert">Convert</string>
+    <string name="cancel">Cancel</string>
+    <string name="items_count">%1$d / %2$d</string>
+    <string name="lib_count_downloading">Downloading (%1$d)</string>
+    <string name="lib_count_selected">Selected (%1$d)</string>
+    <string name="lib_photo_position">%1$d / %2$d</string>
+    <string name="lib_player_position">%1$s / %2$s</string>
+    <string name="lib_open_failed">Could not open this file.</string>
+    <string name="lib_operation_progress">%1$s  %2$d/%3$d</string>
+    <string name="lib_retry_delay">Try again in %1$d s.</string>
+    <string name="lib_vault_open">Open Vault</string>
+    <string name="player_queue_count">Queue · %1$d/%2$d</string>
+    <string name="player_queue_details">Play queue  ·  %1$d/%2$d</string>
+    <string name="player_countdown">Up next in %1$d s</string>
+    <string name="player_lyrics_prompt">Open an LRC file to see synced lyrics or a TXT file to read them.</string>
+    <string name="player_seek_position">%1$s / %2$s</string>
+    <string name="player_seek_back">−%1$s</string>
+    <string name="player_seek_forward">+%1$s</string>
+    <string name="player_skip_seconds">%1$d s</string>
+    <string name="player_data_warning_audio">The next item will use mobile data. Tap to continue.</string>
+    <string name="player_data_warning_video">The next video will use mobile data. Continue?</string>
+    <string name="player_buffer_quality">Your connection is slow. Switch to %1$s</string>
+    <string name="site_media_count">%1$d</string>
+    <string name="site_selected_photos">Photos  %1$d/%2$d</string>
+    <string name="site_also_quick_access">Also add to Quick access</string>
+    <string name="site_invalid_bookmark">Enter a public HTTPS URL without credentials or session links.</string>
+    <string name="remember">Remember my choice</string>
+    <string name="retry">Retry</string>
+</resources>

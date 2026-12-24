@@ -1,0 +1,293 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <queries>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.whatsapp.w4b"/>
+    </queries>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <application android:name=".SnapSealApp" android:allowBackup="false"
+        android:fullBackupContent="false" android:dataExtractionRules="@xml/data_extraction_rules"
+        android:label="${appLabel}" android:icon="@mipmap/ic_launcher"
+        android:theme="@style/AppTheme" android:usesCleartextTraffic="false" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop"
+            android:supportsPictureInPicture="true" android:resizeableActivity="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <!-- Public media destinations only. Domain association stays under Android's control. -->
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="youtube.com"/>
+                <data android:host="www.youtube.com"/>
+                <data android:host="m.youtube.com"/>
+                <data android:host="music.youtube.com"/>
+                <data android:path="/watch"/>
+                <data android:path="/playlist"/>
+                <data android:pathPrefix="/shorts/"/>
+                <data android:pathPrefix="/live/"/>
+                <data android:pathPrefix="/embed/"/>
+                <data android:pathPrefix="/channel/"/>
+                <data android:pathPrefix="/@"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="youtu.be"/>
+                <data android:host="fb.watch"/>
+                <data android:host="www.fb.watch"/>
+                <data android:host="m.fb.watch"/>
+                <data android:host="vm.tiktok.com"/>
+                <data android:host="vt.tiktok.com"/>
+                <data android:host="pin.it"/>
+                <data android:host="dai.ly"/>
+                <data android:host="on.soundcloud.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="facebook.com"/>
+                <data android:host="www.facebook.com"/>
+                <data android:host="m.facebook.com"/>
+                <data android:host="fb.com"/>
+                <data android:path="/watch"/>
+                <data android:path="/video.php"/>
+                <data android:pathPrefix="/reel/"/>
+                <data android:pathPrefix="/watch/"/>
+                <data android:pathPrefix="/share/v/"/>
+                <data android:pathPrefix="/share/r/"/>
+                <data android:pathPattern="/.*/videos/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.instagram.com"/>
+                <data android:host="instagram.com"/>
+                <data android:host="m.instagram.com"/>
+                <data android:pathPrefix="/reel/"/>
+                <data android:pathPrefix="/p/"/>
+                <data android:pathPrefix="/share/"/>
+                <data android:pathPrefix="/tv/"/>
+                <data android:pathPrefix="/reels/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.tiktok.com"/>
+                <data android:host="m.tiktok.com"/>
+                <data android:host="www.tiktok.in"/>
+                <data android:host="tiktok.com"/>
+                <data android:pathPrefix="/v/"/>
+                <data android:pathPrefix="/share/video/"/>
+                <data android:pathPrefix="/t/"/>
+                <data android:pathPrefix="/music/"/>
+                <data android:pathPrefix="/i18n/share/video/"/>
+                <data android:pathPattern="/@.*/video/.*"/>
+                <data android:pathPattern="/@.*/photo/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.snapchat.com"/>
+                <data android:host="snapchat.com"/>
+                <data android:pathPrefix="/spotlight/"/>
+                <data android:pathPattern="/@.*/spotlight/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.dailymotion.com"/>
+                <data android:host="dailymotion.com"/>
+                <data android:pathPrefix="/video/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="x.com"/>
+                <data android:host="www.x.com"/>
+                <data android:host="m.x.com"/>
+                <data android:host="mobile.x.com"/>
+                <data android:host="twitter.com"/>
+                <data android:host="www.twitter.com"/>
+                <data android:host="m.twitter.com"/>
+                <data android:host="mobile.twitter.com"/>
+                <data android:pathPattern="/.*/status/.*"/>
+                <data android:pathPattern="/.*/statuses/.*"/>
+                <data android:pathPrefix="/i/web/status/"/>
+                <data android:pathPrefix="/i/web/statuses/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="threads.com"/>
+                <data android:host="www.threads.com"/>
+                <data android:host="threads.net"/>
+                <data android:host="www.threads.net"/>
+                <data android:pathPattern="/@.*/post/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="bsky.app"/>
+                <data android:pathPattern="/profile/.*/post/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.kwai.com"/>
+                <data android:host="kwai.com"/>
+                <data android:host="www.snackvideo.com"/>
+                <data android:host="snackvideo.com"/>
+                <data android:pathPattern="/@.*/video/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="twitch.tv"/>
+                <data android:host="www.twitch.tv"/>
+                <data android:host="m.twitch.tv"/>
+                <data android:pathPrefix="/videos/"/>
+                <data android:pathPattern="/.*/clip/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="reddit.com"/>
+                <data android:host="www.reddit.com"/>
+                <data android:host="old.reddit.com"/>
+                <data android:pathPrefix="/comments/"/>
+                <data android:pathPattern="/r/.*/comments/.*"/>
+                <data android:pathPattern="/user/.*/comments/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="archive.org"/>
+                <data android:pathPrefix="/details/"/>
+                <data android:pathPrefix="/embed/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.ted.com"/>
+                <data android:host="ted.com"/>
+                <data android:pathPrefix="/talks/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.icc-cricket.com"/>
+                <data android:host="icc-cricket.com"/>
+                <data android:pathPrefix="/videos/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.vidio.com"/>
+                <data android:host="vidio.com"/>
+                <data android:pathPrefix="/watch/"/>
+                <data android:pathPrefix="/embed/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.pinterest.com"/>
+                <data android:host="pinterest.com"/>
+                <data android:pathPrefix="/pin/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="application/vnd.apple.mpegurl"/>
+                <data android:mimeType="application/dash+xml"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity>
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.apk"
+            android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/apk_share"/>
+        </provider>
+        <service android:name=".DownloadService" android:foregroundServiceType="dataSync"
+            android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false"/>
+        <service android:name=".PlaybackService" android:foregroundServiceType="mediaPlayback" android:exported="false">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService"/>
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

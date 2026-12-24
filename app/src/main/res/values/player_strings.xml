@@ -1,0 +1,13 @@
+<resources>
+    <string name="player_queue_count">Cola · %1$d/%2$d</string>
+    <string name="player_queue_details">Cola de reproducción  ·  %1$d/%2$d</string>
+    <string name="player_countdown">A continuación en %1$d s</string>
+    <string name="player_lyrics_prompt">Abre un archivo LRC para ver la letra sincronizada o un TXT para leerla.</string>
+    <string name="player_seek_position">%1$s / %2$s</string>
+    <string name="player_seek_back">−%1$s</string>
+    <string name="player_seek_forward">+%1$s</string>
+    <string name="player_skip_seconds">%1$d s</string>
+    <string name="player_data_warning_audio">El siguiente elemento usará datos móviles. Toca para continuar.</string>
+    <string name="player_data_warning_video">El siguiente vídeo usará datos móviles. ¿Quieres continuar?</string>
+    <string name="player_buffer_quality">La conexión es lenta. Cambiar a %1$s</string>
+</resources>

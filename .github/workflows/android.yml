@@ -1,0 +1,72 @@
+name: SnapSeal · Android
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Instalar el SDK de Android
+        run: sdkmanager 'platforms;android-37.0' 'build-tools;36.0.0' 'ndk;28.2.13676358'
+      - name: Pruebas locales de formatos, cola y biblioteca
+        run: ./gradlew --max-workers=2 :app:testDebugUnitTest
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: pruebas-snapseal
+          path: app/build/reports/
+          retention-days: 7
+  packages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Instalar el SDK de Android
+        run: sdkmanager 'platforms;android-37.0' 'build-tools;36.0.0' 'ndk;28.2.13676358'
+      - name: Compilar las herramientas multimedia ARM64 desde las fuentes verificadas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pkg-config build-essential xz-utils
+          export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/28.2.13676358"
+          mkdir -p build/media
+          (cd build/media && JOBS=3 bash "$GITHUB_WORKSPACE/scripts/build-media-tools.sh" all)
+      - name: Compilar las ediciones Kotlin y compatibilidad
+        run: |
+          mkdir -p build/drop
+          ./gradlew --max-workers=2 :app:assembleRelease -PmediaToolsDir=build/media/build -PnativeOnly=true
+          cp app/build/outputs/apk/release/app-release-unsigned.apk build/drop/SnapSeal-native.unsigned.apk
+          ./gradlew --max-workers=2 :app:assembleRelease -PmediaToolsDir=build/media/build
+          cp app/build/outputs/apk/release/app-release-unsigned.apk build/drop/SnapSeal-compat.unsigned.apk
+          tar czf build/drop/SnapSeal-media-sources.tar.gz scripts/build-media-tools.sh docs/MULTIMEDIA.md THIRD_PARTY.md build/media/src/*tar.*
+          (cd build/drop && sha256sum *.apk *.tar.gz > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: snapseal-candidates
+          path: build/drop/
+          if-no-files-found: error
+          retention-days: 7

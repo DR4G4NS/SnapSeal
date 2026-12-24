@@ -1,0 +1,6 @@
+<resources>
+    <string name="site_media_count">%1$d</string>
+    <string name="site_selected_photos">Fotos  %1$d/%2$d</string>
+    <string name="site_also_quick_access">Añadir también a Acceso rápido</string>
+    <string name="site_invalid_bookmark">Escribe una URL HTTPS pública, sin credenciales ni enlaces de sesión.</string>
+</resources>

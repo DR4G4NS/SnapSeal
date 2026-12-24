@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_paste">Colar link</string>
+    <string name="shortcut_search">Pesquisar</string>
+    <string name="shortcut_files">Meus arquivos</string>
+    <string name="shortcut_vault">Cofre</string>
+    <string name="save_private">Download privado</string>
+    <string name="batch_count">Selecionados  %1$d/%2$d</string>
+    <string name="cut_warning">Confira o início e o fim do trecho.</string>
+    <string name="converting">Convertendo para %1$s…</string>
+    <string name="convert">Converter</string>
+    <string name="cancel">Cancelar</string>
+    <string name="items_count">%1$d / %2$d</string>
+    <string name="lib_count_downloading">Baixando (%1$d)</string>
+    <string name="lib_count_selected">Selecionados (%1$d)</string>
+    <string name="lib_photo_position">%1$d / %2$d</string>
+    <string name="lib_player_position">%1$s / %2$s</string>
+    <string name="lib_open_failed">Não foi possível abrir este arquivo.</string>
+    <string name="lib_operation_progress">%1$s  %2$d/%3$d</string>
+    <string name="lib_retry_delay">Tente novamente em %1$d s.</string>
+    <string name="lib_vault_open">Abrir o Cofre</string>
+    <string name="player_queue_count">Fila · %1$d/%2$d</string>
+    <string name="player_queue_details">Fila de reprodução  ·  %1$d/%2$d</string>
+    <string name="player_countdown">A seguir em %1$d s</string>
+    <string name="player_lyrics_prompt">Abra um arquivo LRC para ver a letra sincronizada ou um TXT para ler a letra.</string>
+    <string name="player_seek_position">%1$s / %2$s</string>
+    <string name="player_seek_back">−%1$s</string>
+    <string name="player_seek_forward">+%1$s</string>
+    <string name="player_skip_seconds">%1$d s</string>
+    <string name="player_data_warning_audio">O próximo item usará dados móveis. Toque para continuar.</string>
+    <string name="player_data_warning_video">O próximo vídeo usará dados móveis. Quer continuar?</string>
+    <string name="player_buffer_quality">A conexão está lenta. Mudar para %1$s</string>
+    <string name="site_media_count">%1$d</string>
+    <string name="site_selected_photos">Fotos  %1$d/%2$d</string>
+    <string name="site_also_quick_access">Adicionar também ao acesso rápido</string>
+    <string name="site_invalid_bookmark">Insira um URL HTTPS público sem credenciais ou links de sessão.</string>
+    <string name="remember">Lembrar minha escolha</string>
+    <string name="retry">Tentar novamente</string>
+</resources>

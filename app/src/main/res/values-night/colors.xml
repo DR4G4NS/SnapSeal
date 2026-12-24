@@ -1,0 +1,8 @@
+<resources>
+    <color name="bg">#171717</color>
+    <color name="ink">#F7F7F7</color>
+    <color name="soft">#AAAAAA</color>
+    <color name="line">#353535</color>
+    <color name="surface">#262626</color>
+    <color name="highlight">#423819</color>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="${testTargetId}" />
+    </queries>
+    <application>
+        <!-- Both components exist only in the separately installed instrumentation APK. -->
+        <provider
+            android:name="org.snapseal.nativeapp.SafTestDocuments"
+            android:authorities="${testTargetId}.test.synthetic.documents"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:permission="android.permission.MANAGE_DOCUMENTS">
+            <intent-filter>
+                <action android:name="android.content.action.DOCUMENTS_PROVIDER" />
+            </intent-filter>
+        </provider>
+        <!-- AndroidX Core declares this signature permission on the app under test.
+             A result activity in the provider's UID is needed for real, persistable URI grants. -->
+        <activity android:theme="@android:style/Theme.NoDisplay" android:excludeFromRecents="true"
+            android:name="org.snapseal.nativeapp.SafTestGrant"
+            android:exported="true"
+            android:permission="${testTargetId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    </application>
+</manifest>

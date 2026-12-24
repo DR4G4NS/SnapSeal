@@ -1,0 +1,22 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="paste" android:icon="@drawable/ic_download"
+        android:shortcutShortLabel="@string/shortcut_paste">
+        <intent android:action="org.snapseal.nativeapp.PASTE"
+            android:targetPackage="org.snapseal.nativeapp" android:targetClass="org.snapseal.nativeapp.MainActivity"/>
+    </shortcut>
+    <shortcut android:shortcutId="search" android:icon="@drawable/ic_search"
+        android:shortcutShortLabel="@string/shortcut_search">
+        <intent android:action="org.snapseal.nativeapp.SEARCH"
+            android:targetPackage="org.snapseal.nativeapp" android:targetClass="org.snapseal.nativeapp.MainActivity"/>
+    </shortcut>
+    <shortcut android:shortcutId="files" android:icon="@drawable/ic_folder"
+        android:shortcutShortLabel="@string/shortcut_files">
+        <intent android:action="org.snapseal.nativeapp.FILES"
+            android:targetPackage="org.snapseal.nativeapp" android:targetClass="org.snapseal.nativeapp.MainActivity"/>
+    </shortcut>
+    <shortcut android:shortcutId="vault" android:icon="@drawable/tool_vault"
+        android:shortcutShortLabel="@string/shortcut_vault">
+        <intent android:action="org.snapseal.nativeapp.VAULT"
+            android:targetPackage="org.snapseal.nativeapp" android:targetClass="org.snapseal.nativeapp.MainActivity"/>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,17 @@
+<resources>
+    <color name="brand">#FFCD22</color>
+    <color name="bg">#FFFFFF</color>
+    <color name="ink">#2F2F2F</color>
+    <color name="soft">#797979</color>
+    <color name="line">#ECECEC</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="highlight">#FFF8E0</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">@color/brand</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

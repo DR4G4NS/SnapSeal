@@ -1,0 +1,13 @@
+<resources>
+    <string name="shortcut_paste">Pegar enlace</string>
+    <string name="shortcut_search">Buscar</string>
+    <string name="shortcut_files">Mis archivos</string>
+    <string name="shortcut_vault">Bóveda</string>
+    <string name="save_private">Descarga privada</string>
+    <string name="batch_count">Seleccionados  %1$d/%2$d</string>
+    <string name="cut_warning">Revisa el inicio y el fin del fragmento.</string>
+    <string name="converting">Convirtiendo a %1$s…</string>
+    <string name="convert">Convertir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="items_count">%1$d / %2$d</string>
+</resources>

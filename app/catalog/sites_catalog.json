@@ -1,0 +1,1028 @@
+[
+  {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/",
+    "aliases": [
+      "instagram.com",
+      "ig.me",
+      "cdninstagram.com"
+    ],
+    "category": "Social",
+    "source": "4 + SpeedDial + InstagramVideoExtractor/fz0/ee5",
+    "engine": "Instagram",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Facebook",
+    "url": "https://m.facebook.com/",
+    "aliases": [
+      "facebook.com",
+      "fb.watch",
+      "fb.com",
+      "fbcdn.net"
+    ],
+    "category": "Social",
+    "source": "26 + SpeedDial + C5597i",
+    "engine": "Facebook",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "TikTok",
+    "url": "https://www.tiktok.com/explore",
+    "aliases": [
+      "tiktok.com",
+      "tt.site",
+      "musical.ly",
+      "share.musemuse.cn"
+    ],
+    "category": "Social",
+    "source": "SpeedDial + C5602n/C5603o/C5614z",
+    "engine": "TikTok",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "YouTube",
+    "url": "https://m.youtube.com/",
+    "aliases": [
+      "youtube.com",
+      "youtu.be",
+      "youtube-nocookie.com"
+    ],
+    "category": "Vídeo",
+    "source": "1 + SpeedDial + SiteInjectCode",
+    "engine": "Youtube",
+    "status": "direct",
+    "http": "302 → www.youtube.com"
+  },
+  {
+    "name": "Vimeo",
+    "url": "https://vimeo.com/",
+    "aliases": [
+      "player.vimeo.com"
+    ],
+    "category": "Vídeo",
+    "source": "2 + C5584b0",
+    "engine": "Vimeo",
+    "status": "direct",
+    "http": "302 → /watch-home"
+  },
+  {
+    "name": "SoundCloud",
+    "url": "https://soundcloud.com/",
+    "aliases": [
+      "on.soundcloud.com"
+    ],
+    "category": "Música",
+    "source": "C5611w",
+    "engine": "Soundcloud",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Dailymotion",
+    "url": "https://www.dailymotion.com/",
+    "aliases": [
+      "dailymotion.com",
+      "dai.ly"
+    ],
+    "category": "Vídeo",
+    "source": "18 + C5595g",
+    "engine": "Dailymotion",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "X",
+    "url": "https://x.com/",
+    "aliases": [
+      "twitter.com",
+      "mobile.twitter.com",
+      "amp.twimg.com"
+    ],
+    "category": "Social",
+    "source": "28/48 + SpeedDial + C5582a0",
+    "engine": "Twitter",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Instagram Reels",
+    "url": "https://www.instagram.com/reels/",
+    "aliases": [
+      "instagram.com"
+    ],
+    "category": "Social",
+    "source": "SpeedDial",
+    "engine": "Instagram",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "YouTube Music",
+    "url": "https://music.youtube.com/",
+    "aliases": [],
+    "category": "Música",
+    "source": "SiteInjectCode + SnapSeal",
+    "engine": "Youtube",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "YouTube Shorts",
+    "url": "https://www.youtube.com/shorts/",
+    "aliases": [
+      "youtube.com"
+    ],
+    "category": "Vídeo",
+    "source": "SiteInjectCode + SnapSeal",
+    "engine": "Youtube",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Threads",
+    "url": "https://www.threads.com/",
+    "aliases": [
+      "threads.com",
+      "threads.net"
+    ],
+    "category": "Social",
+    "source": "C5613y",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Kwai",
+    "url": "https://www.kwai.com/",
+    "aliases": [
+      "kwai.com",
+      "kwai-video.com",
+      "kwai-pro.com",
+      "kwaiapps.com"
+    ],
+    "category": "Social",
+    "source": "C5601m",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "SnackVideo",
+    "url": "https://www.snackvideo.com/",
+    "aliases": [
+      "snackvideo.com"
+    ],
+    "category": "Social",
+    "source": "C5601m",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Snapchat",
+    "url": "https://www.snapchat.com/spotlight",
+    "aliases": [
+      "snapchat.com",
+      "lens.snapchat.com",
+      "click.snapchat.com"
+    ],
+    "category": "Social",
+    "source": "pha/rha",
+    "engine": "SnapchatSpotlight",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Bluesky",
+    "url": "https://bsky.app/",
+    "aliases": [],
+    "category": "Social",
+    "source": "fp0",
+    "engine": "Bluesky",
+    "status": "direct",
+    "http": "405, GET 200"
+  },
+  {
+    "name": "Reddit",
+    "url": "https://www.reddit.com/",
+    "aliases": [
+      "reddit.com",
+      "embed.reddit.com",
+      "redd.it",
+      "v.redd.it",
+      "i.redd.it",
+      "preview.redd.it"
+    ],
+    "category": "Social",
+    "source": "C5609u",
+    "engine": "Reddit",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com/",
+    "aliases": [
+      "pinterest.com",
+      "pin.it"
+    ],
+    "category": "Social",
+    "source": "C5605q/C5606r/C5607s",
+    "engine": "Pinterest",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "VK",
+    "url": "https://vkvideo.ru/",
+    "aliases": [
+      "vk.com",
+      "vk.ru"
+    ],
+    "category": "Social",
+    "source": "SiteInjectCode + f5c",
+    "engine": "VK",
+    "status": "direct",
+    "http": "418, GET 302 → m.vk.com"
+  },
+  {
+    "name": "Odnoklassniki",
+    "url": "https://ok.ru/",
+    "aliases": [
+      "odnoklassniki.ru"
+    ],
+    "category": "Social",
+    "source": "29/39 + lx7",
+    "engine": "Odnoklassniki",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Palco MP3",
+    "url": "https://www.palcomp3.com.br/",
+    "aliases": [
+      "palcomp3.com.br",
+      "palcomp3.com",
+      "m.palcomp3.com"
+    ],
+    "category": "Música",
+    "source": "C5604p",
+    "engine": "PalcoMP3",
+    "status": "direct",
+    "http": "403"
+  },
+  {
+    "name": "Anghami",
+    "url": "https://play.anghami.com/explore",
+    "aliases": [
+      "anghami.com"
+    ],
+    "category": "Música",
+    "source": "31",
+    "engine": "generic",
+    "status": "direct",
+    "http": "301 → /home, GET 406"
+  },
+  {
+    "name": "Vevo",
+    "url": "https://www.vevo.com/",
+    "aliases": [
+      "vevo.com"
+    ],
+    "category": "Música",
+    "source": "15",
+    "engine": "Vevo",
+    "status": "direct",
+    "http": "301 → www.hq.vevo.com, GET 200"
+  },
+  {
+    "name": "Google Drive",
+    "url": "https://drive.google.com/",
+    "aliases": [
+      "docs.google.com",
+      "drive.usercontent.google.com"
+    ],
+    "category": "Archivos",
+    "source": "GoogleDriveCodec",
+    "engine": "GoogleDrive",
+    "status": "direct",
+    "http": "302 → login"
+  },
+  {
+    "name": "4shared",
+    "url": "https://www.4shared.com/",
+    "aliases": [
+      "4shared.com"
+    ],
+    "category": "Archivos",
+    "source": "q7a/r7a",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Funny or Die",
+    "url": "https://funnyordie.com/",
+    "aliases": [],
+    "category": "Vídeo",
+    "source": "13",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Youku",
+    "url": "https://www.youku.com/",
+    "aliases": [
+      "youku.com",
+      "youku.tv"
+    ],
+    "category": "Vídeo",
+    "source": "14",
+    "engine": "Youku",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Metatube",
+    "url": "https://www.metatube.com/",
+    "aliases": [
+      "metatube.com"
+    ],
+    "category": "Vídeo",
+    "source": "16 + u07",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "iQIYI",
+    "url": "https://www.iqiyi.com/",
+    "aliases": [
+      "iqiyi.com",
+      "iq.com"
+    ],
+    "category": "Vídeo",
+    "source": "19",
+    "engine": "Iqiyi",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Tudou",
+    "url": "https://www.tudou.com/",
+    "aliases": [
+      "tudou.com"
+    ],
+    "category": "Vídeo",
+    "source": "20",
+    "engine": "Youku",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "ICC Cricket",
+    "url": "https://www.icc-cricket.com/",
+    "aliases": [
+      "icc-cricket.com"
+    ],
+    "category": "Deportes",
+    "source": "24",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Bola",
+    "url": "https://www.bola.com/",
+    "aliases": [
+      "bola.com"
+    ],
+    "category": "Deportes",
+    "source": "38",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "MThai",
+    "url": "https://mthai.com/",
+    "aliases": [
+      "video.mthai.com"
+    ],
+    "category": "Vídeo",
+    "source": "35",
+    "engine": "generic",
+    "status": "direct",
+    "http": "200 (antiguo 301)"
+  },
+  {
+    "name": "Twitch",
+    "url": "https://www.twitch.tv/",
+    "aliases": [
+      "twitch.tv"
+    ],
+    "category": "Vídeo",
+    "source": "SnapSeal",
+    "engine": "Twitch",
+    "status": "direct",
+    "http": "405, GET 200"
+  },
+  {
+    "name": "Bandcamp",
+    "url": "https://bandcamp.com/",
+    "aliases": [],
+    "category": "Música",
+    "source": "SnapSeal",
+    "engine": "Bandcamp",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Internet Archive",
+    "url": "https://archive.org/",
+    "aliases": [],
+    "category": "Archivos",
+    "source": "SnapSeal",
+    "engine": "archive.org",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "TED",
+    "url": "https://www.ted.com/",
+    "aliases": [
+      "ted.com"
+    ],
+    "category": "Vídeo",
+    "source": "SnapSeal",
+    "engine": "Ted",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "PeerTube",
+    "url": "https://joinpeertube.org/",
+    "aliases": [
+      "peertube.tv",
+      "framatube.org"
+    ],
+    "category": "Vídeo",
+    "source": "SnapSeal",
+    "engine": "PeerTube",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Mixcloud",
+    "url": "https://www.mixcloud.com/",
+    "aliases": [
+      "mixcloud.com"
+    ],
+    "category": "Música",
+    "source": "SnapSeal",
+    "engine": "Mixcloud",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Shazam",
+    "url": "https://www.shazam.com/",
+    "aliases": [
+      "shazam.com"
+    ],
+    "category": "Música",
+    "source": "p396o/f8a",
+    "engine": "OpenMusic",
+    "status": "direct",
+    "http": "200"
+  },
+  {
+    "name": "Deezer",
+    "url": "https://www.deezer.com/",
+    "aliases": [
+      "deezer.com",
+      "link.deezer.com"
+    ],
+    "category": "Música",
+    "source": "p396o/x52",
+    "engine": "OpenMusic",
+    "status": "direct",
+    "http": "301 → /es/, GET 200"
+  },
+  {
+    "name": "Spotify",
+    "url": "https://open.spotify.com/",
+    "aliases": [
+      "spotify.com",
+      "spotify.link"
+    ],
+    "category": "Música",
+    "source": "p396o/ypa",
+    "engine": "OpenMusic",
+    "status": "direct",
+    "http": "302 → /intl-es/, GET 200"
+  },
+  {
+    "name": "FunnyMP4",
+    "url": "",
+    "aliases": [
+      "Funny MP4",
+      "bit.ly"
+    ],
+    "source": "3",
+    "status": "short"
+  },
+  {
+    "name": "Wapking",
+    "url": "",
+    "aliases": [
+      "Wap King",
+      "wapking.com"
+    ],
+    "source": "5",
+    "status": "manual"
+  },
+  {
+    "name": "Metacafe",
+    "url": "",
+    "aliases": [
+      "Meta Cafe",
+      "metacafe.com"
+    ],
+    "source": "6",
+    "status": "historical",
+    "notice": "La plataforma original dejó de funcionar en 2021. Busca una copia publicada por el autor.",
+    "alternative": "Vimeo"
+  },
+  {
+    "name": "Pagal Worlds",
+    "url": "",
+    "aliases": [
+      "Pagalworld",
+      "Pagal World",
+      "bit.ly"
+    ],
+    "source": "7",
+    "status": "short"
+  },
+  {
+    "name": "Freshmaza",
+    "url": "",
+    "aliases": [
+      "Fresh Maza",
+      "freshmaza.info"
+    ],
+    "source": "8",
+    "status": "manual"
+  },
+  {
+    "name": "Yum Video",
+    "url": "",
+    "aliases": [
+      "YumVideo",
+      "yumvideo.com"
+    ],
+    "source": "9",
+    "status": "manual"
+  },
+  {
+    "name": "Vuclip",
+    "url": "",
+    "aliases": [
+      "Vu Clip",
+      "vuclip.com",
+      "m.vuclip.com"
+    ],
+    "source": "10",
+    "status": "manual"
+  },
+  {
+    "name": "DailyTube",
+    "url": "",
+    "aliases": [
+      "Daily Tube",
+      "dailytube.in"
+    ],
+    "source": "11",
+    "status": "manual"
+  },
+  {
+    "name": "LiveLeak",
+    "url": "",
+    "aliases": [
+      "Live Leak",
+      "liveleak.com"
+    ],
+    "source": "12",
+    "status": "historical",
+    "notice": "El servicio cerró en 2021. Comprueba si el autor ha vuelto a publicar el vídeo en otro sitio.",
+    "alternative": "YouTube"
+  },
+  {
+    "name": "Vine",
+    "url": "",
+    "aliases": [
+      "Vine Camera",
+      "vine.co",
+      "vine.com"
+    ],
+    "source": "17",
+    "status": "historical",
+    "notice": "Vine dejó de publicar vídeos en 2017. Su archivo original ya no permite descargarlos.",
+    "alternative": "YouTube Shorts"
+  },
+  {
+    "name": "SAPO Vídeos",
+    "url": "",
+    "aliases": [
+      "SAPO",
+      "SAPO Videos",
+      "videos.sapo.pt"
+    ],
+    "source": "21",
+    "status": "historical",
+    "notice": "En 2023 se retiraron los vídeos de usuarios sin acuerdo con SAPO. La antigua portada ya no está disponible.",
+    "alternative": "Dailymotion"
+  },
+  {
+    "name": "Hotsouth",
+    "url": "",
+    "aliases": [
+      "Hot South",
+      "hotsouth.net"
+    ],
+    "source": "22",
+    "status": "manual"
+  },
+  {
+    "name": "Mirchifun",
+    "url": "",
+    "aliases": [
+      "Mirchi Fun",
+      "mirchifun.com"
+    ],
+    "source": "23",
+    "status": "manual"
+  },
+  {
+    "name": "Vid.me",
+    "url": "",
+    "aliases": [
+      "Vidme",
+      "Vid Me"
+    ],
+    "source": "25",
+    "status": "historical",
+    "notice": "El servicio de vídeo cerró en 2017. El dominio pudo cambiar de propietario.",
+    "alternative": "Vimeo"
+  },
+  {
+    "name": "Anime FLV",
+    "url": "",
+    "aliases": [
+      "AnimeFLV",
+      "animeflv.net",
+      "animeflv.one"
+    ],
+    "source": "27 + C5585c",
+    "status": "manual"
+  },
+  {
+    "name": "Mp4Mania",
+    "url": "",
+    "aliases": [
+      "MP4 Mania",
+      "mp4mania.com"
+    ],
+    "source": "30",
+    "status": "manual"
+  },
+  {
+    "name": "Elanimeonline",
+    "url": "",
+    "aliases": [
+      "El Anime Online",
+      "elanimeonline.com",
+      "m.elanimeonline.com"
+    ],
+    "source": "32",
+    "status": "manual"
+  },
+  {
+    "name": "Animalog",
+    "url": "",
+    "aliases": [
+      "Anima Log",
+      "animalog.com.br"
+    ],
+    "source": "33",
+    "status": "manual"
+  },
+  {
+    "name": "AnimeQ",
+    "url": "",
+    "aliases": [
+      "Anime Q",
+      "animeq.com.br"
+    ],
+    "source": "34",
+    "status": "manual"
+  },
+  {
+    "name": "Fresh Videoz",
+    "url": "",
+    "aliases": [
+      "FreshVideoz",
+      "goo.gl"
+    ],
+    "source": "36",
+    "status": "short"
+  },
+  {
+    "name": "AnimeYT",
+    "url": "",
+    "aliases": [
+      "Anime YT",
+      "animeyt.tv"
+    ],
+    "source": "37 + C5587d",
+    "status": "manual"
+  },
+  {
+    "name": "atozmp3",
+    "url": "",
+    "aliases": [
+      "A to Z MP3",
+      "atozmp3.co"
+    ],
+    "source": "40",
+    "status": "manual"
+  },
+  {
+    "name": "Djpunjab",
+    "url": "",
+    "aliases": [
+      "DJ Punjab",
+      "djpunjab.com"
+    ],
+    "source": "41",
+    "status": "manual"
+  },
+  {
+    "name": "tubetamil",
+    "url": "",
+    "aliases": [
+      "Tube Tamil",
+      "tubetamil.com"
+    ],
+    "source": "42",
+    "status": "manual"
+  },
+  {
+    "name": "filmywap",
+    "url": "",
+    "aliases": [
+      "Filmy Wap",
+      "filmywap.com"
+    ],
+    "source": "43 + C5598j",
+    "status": "manual"
+  },
+  {
+    "name": "videoming",
+    "url": "",
+    "aliases": [
+      "Video Ming",
+      "videoming.com"
+    ],
+    "source": "44",
+    "status": "manual"
+  },
+  {
+    "name": "Kupee",
+    "url": "",
+    "aliases": [],
+    "source": "45",
+    "status": "excluded"
+  },
+  {
+    "name": "Kill Virus",
+    "url": "",
+    "aliases": [],
+    "source": "46",
+    "status": "excluded"
+  },
+  {
+    "name": "Descuento",
+    "url": "",
+    "aliases": [],
+    "source": "47",
+    "status": "excluded"
+  },
+  {
+    "name": "Estados de WhatsApp",
+    "url": "",
+    "aliases": [],
+    "source": "SpeedDial",
+    "status": "local"
+  },
+  {
+    "name": "Musical.ly",
+    "url": "",
+    "aliases": [
+      "Musically",
+      "Musical Ly"
+    ],
+    "source": "C5602n/C5603o",
+    "status": "historical",
+    "notice": "Musical.ly se integró en TikTok en 2018. Usa el enlace actual de la publicación.",
+    "alternative": "TikTok"
+  },
+  {
+    "name": "Cima4u",
+    "url": "",
+    "aliases": [
+      "Cima 4 U",
+      "live.cima4u.tv"
+    ],
+    "source": "C5591f",
+    "status": "manual"
+  },
+  {
+    "name": "JKAnime",
+    "url": "",
+    "aliases": [
+      "JK Anime",
+      "jkanime.net"
+    ],
+    "source": "C5599k",
+    "status": "manual"
+  },
+  {
+    "name": "JoyMovies",
+    "url": "",
+    "aliases": [
+      "Joy Movies",
+      "joymovies.com"
+    ],
+    "source": "C5600l",
+    "status": "manual"
+  },
+  {
+    "name": "IndianMoviePro",
+    "url": "",
+    "aliases": [
+      "Indian Movie Pro",
+      "indianmoviepro.com"
+    ],
+    "source": "hb5",
+    "status": "manual"
+  },
+  {
+    "name": "YeVideo",
+    "url": "",
+    "aliases": [
+      "Ye Video",
+      "yevideo.com"
+    ],
+    "source": "f6d",
+    "status": "manual"
+  },
+  {
+    "name": "YoVideo",
+    "url": "",
+    "aliases": [
+      "Yo Video",
+      "yovideo.in"
+    ],
+    "source": "f6d",
+    "status": "manual"
+  },
+  {
+    "name": "XHamster",
+    "url": "",
+    "aliases": [
+      "X Hamster"
+    ],
+    "source": "C5586c0",
+    "status": "manual"
+  },
+  {
+    "name": "XVideos",
+    "url": "",
+    "aliases": [
+      "X Videos"
+    ],
+    "source": "C5588d0/e5d",
+    "status": "manual"
+  },
+  {
+    "name": "Beeg",
+    "url": "",
+    "aliases": [
+      "BEEG"
+    ],
+    "source": "C5589e",
+    "status": "manual"
+  },
+  {
+    "name": "XNXX",
+    "url": "",
+    "aliases": [
+      "X N X X"
+    ],
+    "source": "C5590e0/C6353ql",
+    "status": "manual"
+  },
+  {
+    "name": "Erome",
+    "url": "",
+    "aliases": [
+      "E Rome"
+    ],
+    "source": "C5596h",
+    "status": "manual"
+  },
+  {
+    "name": "Pornhub",
+    "url": "",
+    "aliases": [
+      "Porn Hub"
+    ],
+    "source": "C5608t",
+    "status": "manual"
+  },
+  {
+    "name": "Redtube",
+    "url": "",
+    "aliases": [
+      "Red Tube"
+    ],
+    "source": "C5610v",
+    "status": "manual"
+  },
+  {
+    "name": "SpankBang",
+    "url": "",
+    "aliases": [
+      "Spank Bang"
+    ],
+    "source": "C5612x",
+    "status": "manual"
+  },
+  {
+    "name": "EPorner",
+    "url": "",
+    "aliases": [
+      "E Porner"
+    ],
+    "source": "k83",
+    "status": "manual"
+  },
+  {
+    "name": "YouPorn",
+    "url": "",
+    "aliases": [
+      "You Porn"
+    ],
+    "source": "g6d",
+    "status": "manual"
+  },
+  {
+    "name": "Tube8",
+    "url": "",
+    "aliases": [
+      "Tube 8"
+    ],
+    "source": "jtb",
+    "status": "manual"
+  },
+  {
+    "name": "Thumbzilla",
+    "url": "",
+    "aliases": [
+      "Thumb Zilla"
+    ],
+    "source": "rcb",
+    "status": "manual"
+  },
+  {
+    "name": "Mobiuspace",
+    "url": "",
+    "aliases": [],
+    "source": "MobiuspaceVideoExtractor",
+    "status": "excluded"
+  },
+  {
+    "name": "SnapTube",
+    "url": "",
+    "aliases": [],
+    "source": "xha",
+    "status": "excluded"
+  }
+]
