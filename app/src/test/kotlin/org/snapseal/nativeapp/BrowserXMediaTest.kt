@@ -92,7 +92,11 @@ class BrowserXMediaTest {
                     null
                 }, {}, { error("Missing player") })
             }
-            assertSame(failure, result.exceptionOrNull())
+            // Recovery of coroutine stack traces can copy IOException across a suspension.
+            // The original exception must still be the root cause and have the same type.
+            val propagated = requireNotNull(result.exceptionOrNull())
+            assertEquals(failure.javaClass, propagated.javaClass)
+            assertSame(failure, generateSequence(propagated) { it.cause }.last())
             assertEquals(1, count)
         }
     }
